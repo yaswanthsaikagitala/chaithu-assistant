@@ -13,9 +13,13 @@ This agent uses LiveKit that is 100% free!
 
 
 1. Create the Virtual Envrionment first!
+   python -m venv venv
 2. Activate it
+   venv\Scripts\activate
 3. Install all the required libraries in the requirements.txt file
+   pip install -r requirements.txt
 4. In the .ENV - File you should paste your API-Keys and your LiveKit Secret, LiveKit URL.
    If you want to use the Send Email Tool also specify your Gmail Account and App Password. 
 5. Make sure that your LiveKit Account is set-up correctly. 
+
 
